@@ -374,6 +374,8 @@ module HangoutsChat
         value = Attachment.find_by(:id => detail.prop_key)&.filename || value
       elsif RECORD_ATTRIBUTES.key?(key)
         value = RECORD_ATTRIBUTES[key].constantize.find_by(:id => detail.value).to_s
+      elsif key == "description" && detail.property == "attr"
+        value = without_signature value
       end
 
       decorated_text(nil, title, value, LONG_ATTRIBUTES.include?(key))

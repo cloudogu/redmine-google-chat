@@ -105,7 +105,8 @@ With *Post Description?*, the description of a new issue is posted as a reply to
 the thread of the message. Without a thread, the message about a new issue starts a thread of its
 own for the description.
 
-An email signature below the delimiter of RFC 3676 (a line of exactly `-- `) is left out of the reply. 
+An email signature below the delimiter of RFC 3676 (a line of exactly `-- `) is left out of the reply,
+and of the changed description in messages about issue updates. 
 To remove these from the description of issues created by email, 
 use *Administration › Settings › Incoming emails › Truncate emails after one of these lines* of Redmine. 
 The description of the issue in Redmine stays unchanged otherwise.
